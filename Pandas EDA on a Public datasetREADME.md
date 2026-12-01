@@ -1,4 +1,4 @@
-#Pandas EDA on a Public Dataset
+#  Pandas EDA on a Public Dataset
 
 ## What I Did
 In this task, I performed Exploratory Data Analysis (EDA) on a sample sales dataset using **Python** and **Pandas** to inspect, clean, and summarize tabular data.
